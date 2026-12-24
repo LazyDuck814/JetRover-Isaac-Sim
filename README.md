@@ -8,7 +8,7 @@ JetRover가 실내를 탐색해 빨간 큐브를 찾고, 집어서 출발 위치
 
 <br>
 
-![Isaac Sim과 RViz에서 본 JetRover 통합 시연](media/mission-demo.gif)
+![Isaac Sim과 RViz에서 본 JetRover 통합 시연](media/mission_demo.gif)
 
 <br>
 
